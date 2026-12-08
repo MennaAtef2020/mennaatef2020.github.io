@@ -130,13 +130,14 @@
 
     <article class="card">
       <h3>Blood Cell Analyzer</h3>
-      <p class="role">Computer-vision classifier, live on Hugging Face Spaces</p>
-      <p>An image classifier for blood cell images, packaged as an interactive web app so it can be tried in the browser without setting anything up. The published demo runs the first version of the model. A retrained version reached 60.7% accuracy in testing and is not deployed yet.</p>
+      <p class="role">White blood cell classifier with Grad-CAM, live on Hugging Face Spaces</p>
+      <p>Classifies white blood cells from microscope images into four types, and shows where the model looked with a Grad-CAM heat map plus a one-page PDF report. A second mode takes a whole blood smear, finds the cells by stain colour, classifies each crop and returns an annotated image with per-class counts. Images with no stained nucleus, or with low confidence, are refused instead of guessed, and the interface runs in Arabic and English. The custom CNN reaches 98.4% accuracy on a held-out test set; a fine-tuned MobileNetV2 reaches 95.1%. A third model trained on the Raabin-WBC collection is reported separately, because those images come from a different microscope, lighting and stain.</p>
       <ul class="stack">
-        <li>Python</li><li>Computer vision</li><li>Hugging Face Spaces</li>
+        <li>Python</li><li>TensorFlow / Keras</li><li>Gradio</li><li>OpenCV</li><li>Grad-CAM</li>
       </ul>
       <div class="links">
-        <a href="https://huggingface.co/spaces/menna-22/blood-cell-classifier" target="_blank" rel="noopener">Live demo</a>
+        <a href="https://github.com/MennaAtef2020/blood-cell-classifier" target="_blank" rel="noopener">Repository</a>
+        <a href="https://menna-22-blood-cell-classifier.hf.space" target="_blank" rel="noopener">Live demo</a>
       </div>
     </article>
 
